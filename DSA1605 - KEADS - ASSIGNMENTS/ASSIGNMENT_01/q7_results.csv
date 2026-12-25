@@ -1,0 +1,13 @@
+query,expected,baseline,revised
+wifi password,A2,A1 X,A2 ok
+internet not working in hostel,A2,A8 X,A2 ok
+forgot my pwd,A3,A3 ok,A3 ok
+how to change password,A3,A4 X,A3 ok
+access library journals from home,A5,A1 X,A5 ok
+take a printout,A6,none X,A6 ok
+matlab licence,A7,A7 ok,A7 ok
+test website not opening,A8,A8 ok,A8 ok
+my account is blocked,A9,A1 X,A9 ok
+vpn not connecting,A5,A5 ok,A5 ok
+printer in library,A6,A6 ok,A6 ok
+projector not working,none,A8 X,none ok
